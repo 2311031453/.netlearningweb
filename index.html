@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelas Belajar .NET dan C#</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="icon" href="images/NET-Framework-Logo.png" type="image/png">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo-container">
+                <img src="images/NET-Framework-Logo.png" alt="Logo .NET Framework" class="logo">
+                <h1>Kelas Belajar .NET dan C#</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Beranda</a></li>
+                    <li><a href="#materi">Materi</a></li>
+                    <li><a href="#tentang">Tentang</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
+                </ul>
+            </nav>
+            <div class="header-controls">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <button class="menu-toggle" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h2>Selamat Datang di Kelas .NET dan C#</h2>
+                        <p>Pelajari pengembangan aplikasi dengan teknologi Microsoft terbaru</p>
+                        <button id="cta-button" class="cta-button">Mulai Belajar Sekarang</button>
+                    </div>
+                    <div class="hero-image">
+                        <img src="images/NET-Framework-Logo.png" alt=".NET Framework Logo" class="net-logo-hero">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="content-wrapper container">
+            <article>
+                <section id="materi" class="course-section">
+                    <h2>Materi Pembelajaran</h2>
+                    <div class="course-grid">
+                        <div class="course-card">
+                            <div class="course-icon">C#</div>
+                            <h3>Dasar-dasar C#</h3>
+                            <p>Pelajari sintaks dasar, tipe data, dan struktur kontrol dalam C#.</p>
+                            <button class="course-btn">Pelajari</button>
+                        </div>
+                        <div class="course-card">
+                            <div class="course-icon">OOP</div>
+                            <h3>Object-Oriented Programming</h3>
+                            <p>Konsep OOP: encapsulation, inheritance, polymorphism dalam C#.</p>
+                            <button class="course-btn">Pelajari</button>
+                        </div>
+                        <div class="course-card">
+                            <div class="course-icon">.NET</div>
+                            <h3>.NET Framework</h3>
+                            <p>Memahami arsitektur dan komponen utama .NET Framework.</p>
+                            <button class="course-btn">Pelajari</button>
+                        </div>
+                        <div class="course-card">
+                            <div class="course-icon">ASP</div>
+                            <h3>ASP.NET Core</h3>
+                            <p>Membangun aplikasi web modern dengan ASP.NET Core.</p>
+                            <button class="course-btn">Pelajari</button>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="tentang" class="about-section">
+                    <h2>Tentang Kelas Ini</h2>
+                    <p>Kelas ini dirancang untuk pemula yang ingin mempelajari pengembangan aplikasi menggunakan teknologi .NET dan bahasa pemrograman C#. Materi disusun secara bertahap dari konsep dasar hingga menengah.</p>
+                    <p>Kami menyediakan lingkungan belajar interaktif dengan contoh kode, latihan, dan proyek nyata untuk memperkuat pemahaman Anda.</p>
+                    
+                    <div class="features">
+                        <div class="feature">
+                            <h3>Pembelajaran Interaktif</h3>
+                            <p>Dengan kuis dan tantangan coding yang menarik</p>
+                        </div>
+                        <div class="feature">
+                            <h3>Proyek Nyata</h3>
+                            <p>Bangun portfolio dengan proyek yang relevan dengan industri</p>
+                        </div>
+                        <div class="feature">
+                            <h3>Dukungan Mentor</h3>
+                            <p>Dapatkan bantuan langsung dari instruktur berpengalaman</p>
+                        </div>
+                    </div>
+                </section>
+            </article>
+
+            <aside>
+                <div class="profile-card">
+                    <img src="images/profile.jpg" alt="Foto Instruktur" class="profile-img">
+                    <h3>Biodata Instruktur</h3>
+                    <p><strong>Nama:</strong> JOKO PRAMONO RAMADHANI</p>
+                    <p><strong>Spesialisasi:</strong> .NET Developer</p>
+                    <p><strong>Pengalaman:</strong> 1 tahun</p>
+                    <p><strong>Email:</strong> jokopramonoramadhani@gmail.com</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">GitHub</a>
+                        <a href="#" class="social-link">LinkedIn</a>
+                    </div>
+                </div>
+
+                <div class="newsletter">
+                    <h3>Berlangganan Newsletter</h3>
+                    <p>Dapatkan update materi terbaru langsung ke email Anda</p>
+                    <form id="newsletter-form">
+                        <input type="email" placeholder="Alamat email Anda" required>
+                        <button type="submit">Berlangganan</button>
+                    </form>
+                </div>
+
+                <div class="upcoming-events">
+                    <h3>Acara Mendatang</h3>
+                    <div class="event">
+                        <h4>Workshop C# Fundamentals</h4>
+                        <p> 15 September 2025</p>
+                        <p> 13:00 - 16:00 WIB</p>
+                    </div>
+                    <div class="event">
+                        <h4>Q&A Session: .NET Best Practices</h4>
+                        <p> 22 September 2025</p>
+                        <p> 10:00 - 12:00 WIB</p>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="images/NET-Framework-Logo.png" alt="Logo .NET Framework" class="logo">
+                        <h3>Kelas Belajar .NET dan C#</h3>
+                    </div>
+                    <p>Platform pembelajaran untuk menguasai pengembangan aplikasi dengan teknologi Microsoft.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Tautan Cepat</h3>
+                    <ul>
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#materi">Materi</a></li>
+                        <li><a href="#tentang">Tentang</a></li>
+                        <li><a href="#kontak">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Kontak</h3>
+                    <p>Email: info@kelasdotnet.com</p>
+                    <p>Telepon: +62 123 456 789</p>
+                    <p>Alamat: Jl. Teknologi No. 123, Jakarta</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Kelas Belajar .NET dan C#</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
